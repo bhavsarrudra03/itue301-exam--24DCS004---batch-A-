@@ -1,0 +1,7 @@
+{
+  "name": "hospital-appointment-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js", "mongo-demo": "node scripts/mongoDemo.js"},
+  "dependencies": {"dotenv": "latest", "express": "latest", "mongoose": "latest", "cors": "latest"}
+}
